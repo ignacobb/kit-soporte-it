@@ -1,0 +1,8 @@
+# Archivos temporales de Windows y de editores
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.tmp
+*.log
+.vscode/

@@ -4,7 +4,7 @@ Scripts de PowerShell para relevar y diagnosticar PCs de hogares y PyMEs sin ins
 Pensados para trabajo de soporte técnico real: llegar a la máquina, correr dos scripts y tener
 el inventario y el diagnóstico en la mano.
 
-Probado en Windows 10 y Windows 11 con PowerShell 5.1 (el que viene con Windows).
+Escrito para Windows 10 y Windows 11 con PowerShell 5.1, el que viene con Windows. Usa solo cmdlets que existen en esa versión (CIM, NetTCPIP, Storage).
 
 ## Contenido
 

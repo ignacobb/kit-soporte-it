@@ -1,0 +1,29 @@
+name: Idea o mejora
+description: Proponer un dato nuevo, un parámetro o un cambio de comportamiento.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qué problema de soporte resuelve
+      description: Contá la situación real en la que falta este dato o esta función.
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Cómo lo imaginás
+      description: Parámetro, salida esperada, ejemplo de uso.
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Qué hacés hoy en su lugar
+  - type: checkboxes
+    id: reglas
+    attributes:
+      label: Reglas del proyecto
+      options:
+        - label: Funciona en Windows PowerShell 5.1 sin dependencias externas.
+          required: true
+        - label: No escribe fuera de la carpeta de salida ni modifica el equipo.
+          required: true

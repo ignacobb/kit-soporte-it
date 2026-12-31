@@ -1,0 +1,62 @@
+name: Error en un script
+description: Un script falla, tira un error o devuelve datos incorrectos.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Antes de abrir el issue, revisá `errores.txt` en la carpeta de salida: casi siempre dice qué sección falló.
+  - type: dropdown
+    id: script
+    attributes:
+      label: Script
+      options:
+        - Inventario-PC.ps1
+        - Diagnostico-Red.ps1
+        - tests/Run-Tests.ps1
+        - Otro
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Versión de Windows
+      description: Salida de `winver`, por ejemplo "Windows 11 Pro 23H2 build 22631.4460".
+    validations:
+      required: true
+  - type: input
+    id: powershell
+    attributes:
+      label: Versión de PowerShell
+      description: Salida de `$PSVersionTable.PSVersion`.
+    validations:
+      required: true
+  - type: dropdown
+    id: admin
+    attributes:
+      label: ¿Corriste como administrador?
+      options:
+        - "Sí"
+        - "No"
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Qué esperabas que pasara
+    validations:
+      required: true
+  - type: textarea
+    id: pasado
+    attributes:
+      label: Qué pasó
+      description: Pegá el mensaje de error completo y las últimas líneas de `errores.txt`.
+    validations:
+      required: true
+  - type: textarea
+    id: comando
+    attributes:
+      label: Comando exacto que corriste
+      render: powershell
+    validations:
+      required: true

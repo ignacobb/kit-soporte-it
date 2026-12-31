@@ -1,5 +1,7 @@
 # Kit de soporte IT para Windows
 
+[![Pruebas](https://github.com/ignacobb/kit-soporte-it/actions/workflows/ci.yml/badge.svg)](https://github.com/ignacobb/kit-soporte-it/actions/workflows/ci.yml)
+
 Dos scripts de PowerShell para relevar y diagnosticar una PC con Windows durante una visita técnica.
 Sin instalar nada, sin dependencias externas y sin mandar datos a ningún lado: todo queda en el disco
 local, en archivos que podés abrir con Excel o con cualquier editor.
@@ -117,7 +119,7 @@ El diccionario completo de campos está en [`docs/campos.md`](docs/campos.md).
 
 ## Salida de ejemplo
 
-Así se ve el resumen del inventario (datos de la máquina de prueba):
+Así se ve el resumen del inventario (salida real del script con los datos simulados de las pruebas):
 
 ```text
 Inventario - 2026-12-31 17:04:59

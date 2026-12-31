@@ -1,5 +1,7 @@
 # Windows IT support kit
 
+[![Tests](https://github.com/ignacobb/kit-soporte-it/actions/workflows/ci.yml/badge.svg)](https://github.com/ignacobb/kit-soporte-it/actions/workflows/ci.yml)
+
 Two PowerShell scripts to inventory and diagnose a Windows PC during an on-site support visit.
 No installation, no external dependencies, no data sent anywhere: everything stays on the local
 disk in files you can open with Excel or any text editor.
